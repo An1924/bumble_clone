@@ -1,0 +1,21 @@
+2025/12/12-15:23:15.549 32f036c Reusing MANIFEST /private/var/folders/hf/365l06tj35b0dh9tpjth8y4m0000gn/T/flutter_tools.mIzPeq/flutter_tools_chrome_device.3jYOes/Default/IndexedDB/http_localhost_49360.indexeddb.leveldb/MANIFEST-000001
+2025/12/12-15:23:15.550 32f036c Recovering log #3
+2025/12/12-15:23:15.550 32f036c Reusing old log /private/var/folders/hf/365l06tj35b0dh9tpjth8y4m0000gn/T/flutter_tools.mIzPeq/flutter_tools_chrome_device.3jYOes/Default/IndexedDB/http_localhost_49360.indexeddb.leveldb/000003.log 
+2025/12/12-15:23:15.615 32f036c Level-0 table #5: started
+2025/12/12-15:23:15.618 32f036c Level-0 table #5: 1855 bytes OK
+2025/12/12-15:23:15.620 32f036c Delete type=0 #3
+2025/12/12-15:23:15.622 32f036c Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/12/12-15:30:47.521 32f039d Level-0 table #7: started
+2025/12/12-15:30:47.523 32f039d Level-0 table #7: 652 bytes OK
+2025/12/12-15:30:47.530 32f039d Delete type=0 #4
+2025/12/12-15:30:47.531 32f036c Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/12/12-15:33:11.939 32f039d Level-0 table #9: started
+2025/12/12-15:33:11.947 32f039d Level-0 table #9: 652 bytes OK
+2025/12/12-15:33:11.956 32f039d Delete type=0 #6
+2025/12/12-15:33:11.956 32f036c Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 116 : 1
+2025/12/12-15:33:11.956 32f036c Compacting 1@0 + 1@1 files
+2025/12/12-15:33:11.958 32f036c Generated table #10@0: 13 keys, 651 bytes
+2025/12/12-15:33:11.960 32f036c Compacted 1@0 + 1@1 files => 651 bytes
+2025/12/12-15:33:11.962 32f036c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/12/12-15:33:11.963 32f036c Delete type=2 #9
+2025/12/12-15:33:11.963 32f036c Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 116 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

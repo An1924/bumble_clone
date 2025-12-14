@@ -1,0 +1,16 @@
+# ===== Firebase =====
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+firebase.json
+.firebaserc
+
+# ===== Android =====
+android/local.properties
+android/.gradle/
+
+# ===== iOS =====
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/
